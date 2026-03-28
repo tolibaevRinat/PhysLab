@@ -1,0 +1,108 @@
+{
+  "common": {
+    "back": "Orqaga",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "retry": "Qayta urinish",
+    "comingSoon": "Tez kunda",
+    "search": "Qidirish..."
+  },
+  "auth": {
+    "login": "Kirish",
+    "register": "Ro'yxatdan o'tish",
+    "email": "Elektron pochta",
+    "password": "Parol",
+    "fullName": "To'liq ism",
+    "schoolName": "Maktab nomi",
+    "grade": "Sinf",
+    "noAccount": "Hisobingiz yo'qmi?",
+    "hasAccount": "Hisobingiz bormi?",
+    "loginError": "Kirish xatoligi",
+    "registerError": "Ro'yxatdan o'tish xatoligi",
+    "invalidCredentials": "Noto'g'ri email yoki parol"
+  },
+  "home": {
+    "greeting": "Salom, {{name}}!",
+    "greetingDefault": "Salom!",
+    "recommended": "Tavsiya etilgan tajribalar",
+    "categories": "Kategoriyalar",
+    "continue": "O'rganishni davom eting",
+    "allExperiments": "Barcha tajribalar",
+    "noRecent": "Hali tajriba boshlanmagan"
+  },
+  "categories": {
+    "all": "Barchasi",
+    "mechanics": "Mexanika",
+    "electricity": "Elektr",
+    "optics": "Optika",
+    "thermodynamics": "Termodinamika"
+  },
+  "experiments": {
+    "catalog": "Tajribalar katalogi",
+    "search": "Tajriba qidirish...",
+    "new": "Yangi",
+    "notAvailable": "Hozircha mavjud emas",
+    "difficulty": {
+      "easy": "Oson",
+      "medium": "O'rta",
+      "hard": "Qiyin"
+    }
+  },
+  "experiment": {
+    "start": "Boshlash",
+    "pause": "Pauza",
+    "reset": "Qayta o'rnatish",
+    "startTest": "Testni boshlash",
+    "description": "Tavsif",
+    "parameters": "Parametrlar",
+    "length": "Ip uzunligi (m)",
+    "angle": "Burchak (°)",
+    "friction": "Ishqalanish koeffitsienti",
+    "stiffness": "Bikrlik (N/m)",
+    "mass": "Massa (kg)"
+  },
+  "progress": {
+    "title": "Natijalar",
+    "completion": "Umumiy bajarilish",
+    "completed": "Bajarilgan tajribalar",
+    "score": "Ball",
+    "noProgress": "Hali natijalar yo'q",
+    "activity": "Faollik"
+  },
+  "profile": {
+    "title": "Profil",
+    "grade": "{{grade}}-sinf",
+    "experimentsCompleted": "Tajribalar bajarildi",
+    "pointsEarned": "Ballar to'plandi",
+    "logout": "Chiqish",
+    "guest": "Mehmon"
+  },
+  "experimentNames": {
+    "1": "Mayatnik",
+    "2": "Qiya tekislik",
+    "3": "Prujina tebranishlari",
+    "4": "Om qonuni",
+    "5": "Linza",
+    "6": "Erkin tushish",
+    "7": "Arximed qonuni",
+    "8": "Issiqlik kengayishi"
+  },
+  "experimentDescriptions": {
+    "1": "Oddiy mayatnikning tebranish davrini o'rganing. Ip uzunligi va boshlang'ich burchakni o'zgartiring.",
+    "2": "Qiya tekislikda jismning sirpanishini kuzating. Burchak va ishqalanish koeffitsientini o'zgartiring.",
+    "3": "Prujinaga osilgan yukning tebranishlarini o'rganing. Bikrlik va massani o'zgartiring.",
+    "4": "Elektr zanjirida kuchlanish, tok kuchi va qarshilik orasidagi bog'lanishni o'rganing.",
+    "5": "Yorug'lik nurlarining linzadan o'tishini va tasvir hosil bo'lishini kuzating.",
+    "6": "Jismning erkin tushishi va gravitatsiya tezlanishini o'rganing.",
+    "7": "Suyuqlikka botirilgan jismga ta'sir etuvchi ko'taruvchi kuchni o'rganing.",
+    "8": "Jismlarning issiqlik ta'sirida kengayishini kuzating."
+  },
+  "tabs": {
+    "home": "Bosh sahifa",
+    "experiments": "Tajribalar",
+    "progress": "Natijalar",
+    "profile": "Profil"
+  }
+}

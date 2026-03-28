@@ -1,0 +1,83 @@
+import type { Experiment } from "@/types/experiment.types";
+
+export const EXPERIMENTS: Experiment[] = [
+  {
+    id: "1",
+    titleKey: "experimentNames.1",
+    category: "mechanics",
+    difficulty: "easy",
+    isNew: false,
+    component: "PendulumScene",
+    descriptionKey: "experimentDescriptions.1",
+  },
+  {
+    id: "2",
+    titleKey: "experimentNames.2",
+    category: "mechanics",
+    difficulty: "easy",
+    isNew: false,
+    component: "InclinedPlane",
+    descriptionKey: "experimentDescriptions.2",
+  },
+  {
+    id: "3",
+    titleKey: "experimentNames.3",
+    category: "mechanics",
+    difficulty: "medium",
+    isNew: true,
+    component: "SpringScene",
+    descriptionKey: "experimentDescriptions.3",
+  },
+  {
+    id: "4",
+    titleKey: "experimentNames.4",
+    category: "electricity",
+    difficulty: "medium",
+    isNew: false,
+    component: null,
+    descriptionKey: "experimentDescriptions.4",
+  },
+  {
+    id: "5",
+    titleKey: "experimentNames.5",
+    category: "optics",
+    difficulty: "medium",
+    isNew: true,
+    component: null,
+    descriptionKey: "experimentDescriptions.5",
+  },
+  {
+    id: "6",
+    titleKey: "experimentNames.6",
+    category: "mechanics",
+    difficulty: "easy",
+    isNew: false,
+    component: null,
+    descriptionKey: "experimentDescriptions.6",
+  },
+  {
+    id: "7",
+    titleKey: "experimentNames.7",
+    category: "mechanics",
+    difficulty: "hard",
+    isNew: false,
+    component: null,
+    descriptionKey: "experimentDescriptions.7",
+  },
+  {
+    id: "8",
+    titleKey: "experimentNames.8",
+    category: "thermodynamics",
+    difficulty: "hard",
+    isNew: true,
+    component: null,
+    descriptionKey: "experimentDescriptions.8",
+  },
+];
+
+export const CATEGORIES = [
+  { key: "mechanics", icon: "construct-outline" },
+  { key: "electricity", icon: "flash-outline" },
+  { key: "optics", icon: "eye-outline" },
+  { key: "thermodynamics", icon: "thermometer-outline" },
+] as const;

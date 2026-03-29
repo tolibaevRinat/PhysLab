@@ -31,22 +31,34 @@ function Pendulum({ length, initialAngle, isPlaying }: PendulumProps) {
 
   return (
     <group ref={groupRef} position={[0, 2, 0]}>
-      {/* Pivot point */}
+      {/* Support beam */}
+      <mesh position={[0, 0.05, 0]}>
+        <boxGeometry args={[0.5, 0.08, 0.08]} />
+        <meshStandardMaterial color="#FF7A3D" metalness={0.7} roughness={0.2} />
+      </mesh>
+
+      {/* Pivot */}
       <mesh position={[0, 0, 0]}>
         <sphereGeometry args={[0.06, 16, 16]} />
-        <meshStandardMaterial color="#8B8B9E" />
+        <meshStandardMaterial color="#FFFFFF" metalness={0.9} roughness={0.1} />
       </mesh>
 
       {/* String */}
       <mesh position={[0, -length / 2, 0]}>
-        <cylinderGeometry args={[0.015, 0.015, length, 8]} />
-        <meshStandardMaterial color="#FFFFFF" />
+        <cylinderGeometry args={[0.012, 0.012, length, 8]} />
+        <meshStandardMaterial color="#00D4FF" emissive="#00D4FF" emissiveIntensity={0.3} />
       </mesh>
 
       {/* Weight */}
       <mesh position={[0, -length, 0]}>
-        <sphereGeometry args={[0.12, 32, 32]} />
-        <meshStandardMaterial color="#6C63FF" metalness={0.3} roughness={0.4} />
+        <sphereGeometry args={[0.14, 32, 32]} />
+        <meshStandardMaterial
+          color="#FF7A3D"
+          metalness={0.5}
+          roughness={0.2}
+          emissive="#FF3000"
+          emissiveIntensity={0.25}
+        />
       </mesh>
     </group>
   );
@@ -55,8 +67,8 @@ function Pendulum({ length, initialAngle, isPlaying }: PendulumProps) {
 function Ground() {
   return (
     <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.5, 0]}>
-      <planeGeometry args={[6, 6]} />
-      <meshStandardMaterial color="#13131A" />
+      <planeGeometry args={[8, 8]} />
+      <meshStandardMaterial color="#0D0D20" metalness={0.1} roughness={0.9} />
     </mesh>
   );
 }
@@ -67,24 +79,14 @@ interface PendulumSceneProps {
   isPlaying: boolean;
 }
 
-export function PendulumScene({
-  length,
-  initialAngle,
-  isPlaying,
-}: PendulumSceneProps) {
+export function PendulumScene({ length, initialAngle, isPlaying }: PendulumSceneProps) {
   return (
-    <Canvas
-      camera={{ position: [0, 1.5, 4], fov: 50 }}
-      style={{ flex: 1 }}
-    >
-      <ambientLight intensity={0.4} />
-      <pointLight position={[5, 5, 5]} intensity={1} />
-      <pointLight position={[-3, 3, -3]} intensity={0.3} color="#00D4FF" />
-      <Pendulum
-        length={length}
-        initialAngle={initialAngle}
-        isPlaying={isPlaying}
-      />
+    <Canvas camera={{ position: [0, 1.5, 4], fov: 50 }} style={{ flex: 1 }}>
+      <ambientLight intensity={0.7} />
+      <pointLight position={[5, 5, 5]} intensity={2} color="#FFFFFF" />
+      <pointLight position={[-4, 4, 2]} intensity={1.5} color="#FF7A3D" />
+      <pointLight position={[0, -1, 3]} intensity={0.8} color="#00D4FF" />
+      <Pendulum length={length} initialAngle={initialAngle} isPlaying={isPlaying} />
       <Ground />
       <OrbitControls enablePan={false} />
     </Canvas>
